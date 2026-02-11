@@ -1,0 +1,7 @@
+name = "presenton-api-proxy"
+main = "worker.js"
+compatibility_date = "2026-02-11"
+
+[vars]
+# Set in dashboard or with `wrangler secret put` / vars in CI
+BACKEND_URL = "https://api.example.com"
