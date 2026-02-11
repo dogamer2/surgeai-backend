@@ -1,4 +1,4 @@
-name = "presenton-api-proxy"
+name = "surgeai-backend"
 main = "worker.js"
 compatibility_date = "2026-02-11"
 
